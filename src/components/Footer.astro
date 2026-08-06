@@ -4,10 +4,6 @@ import { SITE, SOCIALS } from "@/consts"
 ---
 
 <footer>
-  <p>
-    &copy; {new Date().getFullYear()}
-    {SITE.title}
-  </p>
   <SocialIcons links={SOCIALS} />
 </footer>
 
@@ -20,12 +16,7 @@ import { SITE, SOCIALS } from "@/consts"
 
     @media (width >= 40rem) {
       flex-direction: row;
-      justify-content: space-between;
-    }
-
-    p {
-      font-size: var(--step--1);
-      color: var(--muted-foreground);
+      justify-content: flex-end;
     }
   }
 </style>
